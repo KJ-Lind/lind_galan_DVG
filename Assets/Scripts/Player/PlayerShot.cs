@@ -9,7 +9,9 @@ public class PlayerShot : MonoBehaviour
     PlayerControls controls;
     
     public GameObject myBulletPrefab; 
-    public Transform firePoint;        
+    public Transform firePoint;
+
+  public Transform CrossHair;
 
     public bool canShoot = false;
     
@@ -27,6 +29,9 @@ public class PlayerShot : MonoBehaviour
 
     void Update()
     {
+
+        firePoint.transform.LookAt(CrossHair);
+
         //if (Time.time >= nextFireTime)
         //{
         //    if (canShoot == true)
