@@ -11,18 +11,9 @@ public class BulletScript : MonoBehaviour
 
     void Update()
     {
-        transform.position += transform.right * speed * Time.deltaTime;
+        transform.position += transform.forward * speed * Time.deltaTime;
         _lifeTime += Time.deltaTime;
 
-        if (_lifeTime >= MAX_LIFE_TIME)
-        {
-            Disable();
-        }
-    }
-
-    private void Disable()
-    {
-        _lifeTime = 0f;
-        gameObject.SetActive(false);
+        Destroy(gameObject, MAX_LIFE_TIME);
     }
 }
