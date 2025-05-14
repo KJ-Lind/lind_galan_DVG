@@ -50,6 +50,16 @@ public class RoutFollow : MonoBehaviour
                   Mathf.Pow(tParam, 3) * p3;
 
       transform.position = playerPos;
+
+      Vector3 direction = 3 * Mathf.Pow(1 - tParam, 2) * (p1 - p0) +
+                          6 * (1 - tParam) * tParam * (p2 - p1) +
+                          3 * Mathf.Pow(tParam, 2) * (p3 - p2);
+
+      if(direction != Vector3.zero)
+      {
+        transform.rotation = Quaternion.LookRotation(direction);
+      }
+
       yield return new WaitForEndOfFrame();
     }
 

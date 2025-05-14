@@ -30,7 +30,7 @@ public class PlayerShot : MonoBehaviour
     void Update()
     {
 
-        firePoint.transform.LookAt(CrossHair);
+        transform.transform.LookAt(CrossHair);
 
         //if (Time.time >= nextFireTime)
         //{

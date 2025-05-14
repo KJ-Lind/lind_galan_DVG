@@ -20,7 +20,7 @@ public class GetMouse : MonoBehaviour
 
         if (Physics.Raycast(ray, out RaycastHit collider))
         {
-            Debug.Log("HITTING THE BALL");
+            
         }
 
         Vector3 new_pos = Camera.main.ScreenToWorldPoint(ScreenPosition);
