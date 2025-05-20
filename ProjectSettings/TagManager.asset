@@ -6,6 +6,10 @@ TagManager:
   tags:
   - FxTemporaire
   - Bullet
+  - TriggerEnterZone1
+  - TriggerLeaveZone1
+  - TriggerRight
+  - TriggerRightToDefault
   layers:
   - Default
   - TransparentFX
