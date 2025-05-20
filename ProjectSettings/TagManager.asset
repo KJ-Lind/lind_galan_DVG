@@ -10,6 +10,11 @@ TagManager:
   - TriggerLeaveZone1
   - TriggerRight
   - TriggerRightToDefault
+  - FirstTurn
+  - SecondTurn
+  - MountainTurn
+  - AfterMountainTurn
+  - LakeToMountain
   layers:
   - Default
   - TransparentFX

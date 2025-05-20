@@ -28,8 +28,39 @@ public class ActivateAnimations : MonoBehaviour
         if (other.CompareTag("TriggerRightToDefault"))
         {
             myAnimationController.SetBool("RightToDefault", true);
-            myAnimationController.SetBool("BackToNothing", true);
             myAnimationController.SetBool("LookRight", false);
+        }
+        
+        if (other.CompareTag("FirstTurn"))
+        {
+            myAnimationController.SetBool("LeftToDefault", false);
+            myAnimationController.SetBool("BackToNothing", false);
+            myAnimationController.SetBool("FirstTurn", true);
+        }
+        
+        if (other.CompareTag("SecondTurn"))
+        {
+            myAnimationController.SetBool("FirstTurn", false);
+            myAnimationController.SetBool("RightToDefault", false);
+            myAnimationController.SetBool("SecondTurn", true);
+        }
+        
+        if (other.CompareTag("MountainTurn"))
+        {
+            myAnimationController.SetBool("MountainTurn", true);
+            myAnimationController.SetBool("SecondTurn", false);
+        }
+        
+        if (other.CompareTag("AfterMountainTurn"))
+        {
+            myAnimationController.SetBool("AfterMountainTurn", true);
+            myAnimationController.SetBool("MountainTurn", false);
+        }
+        
+        if (other.CompareTag("LakeToMountain"))
+        {
+            myAnimationController.SetBool("LakeToMountain", true);
+            myAnimationController.SetBool("AfterMountainTurn", false);
         }
     }
 }
