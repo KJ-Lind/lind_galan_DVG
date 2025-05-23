@@ -23,6 +23,7 @@ TagManager:
   - PassMountain
   - LookBack
   - ReturnToPath
+  - EndGame
   layers:
   - Default
   - TransparentFX

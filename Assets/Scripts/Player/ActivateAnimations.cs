@@ -8,6 +8,9 @@ public class ActivateAnimations : MonoBehaviour
 
     public RoutFollow routFollow;
 
+    public GameObject HUD;
+    public GameObject FinalScore;
+
     private void OnTriggerEnter(Collider other)
     { 
         if(other.CompareTag("TriggerEnterZone1"))
@@ -77,6 +80,13 @@ public class ActivateAnimations : MonoBehaviour
         {
             routFollow.speedModifier = 0.0f;
             other.gameObject.SetActive(false); 
+        }
+        
+        if (other.CompareTag("EndGame"))
+        {
+            routFollow.speedModifier = 0.0f;
+            HUD.SetActive(false);
+            FinalScore.SetActive(true);
         }
     }
 }
