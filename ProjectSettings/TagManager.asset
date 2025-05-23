@@ -3,7 +3,27 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - Pivot1
+  - Pivot2
+  - Exit
+  - OpenGame
+  - Bullet
+  - Credits
+  - TutorialTrigger2
+  - TriggerLeaveZone1
+  - TriggerRightToDefault
+  - AfterMountainTurn
+  - MountainTurn
+  - FirstTurn
+  - TriggerEnterZone1
+  - LakeToMountain
+  - EndGame
+  - SecondTurn
+  - TriggerRight
+  - TutorialTrigger1
+  - CloseTuto1
+  - CloseTuto2
   layers:
   - Default
   - TransparentFX
