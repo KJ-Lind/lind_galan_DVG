@@ -97,8 +97,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bf78178f1c53b1459f54760f0ddeeb5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  score: 20
+  score: 100
   plr: {fileID: 0}
+  sound: {fileID: 0}
+  isATutorial: 0
+  routFollow: {fileID: 0}
 --- !u!64 &1797688777877333089
 MeshCollider:
   m_ObjectHideFlags: 0

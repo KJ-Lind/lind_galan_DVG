@@ -11,6 +11,8 @@ public class PlayerShot : MonoBehaviour
     public GameObject myBulletPrefab; 
     public Transform firePoint;
 
+    public PlaySounds sound;
+
   public Transform CrossHair;
 
     public bool canShoot = false;
@@ -53,6 +55,8 @@ public class PlayerShot : MonoBehaviour
         {
             rb.velocity = firePoint.forward * bulletSpeed;
         }
+
+        sound.PlaySound(0);
 
     }
     

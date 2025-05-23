@@ -10,7 +10,7 @@ public class PlaySounds : MonoBehaviour
 
   private void Start()
   {
-    PlaySound(0);
+
   }
 
 
