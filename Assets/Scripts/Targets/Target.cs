@@ -26,6 +26,9 @@ public class Target : MonoBehaviour
       Destroy(other.gameObject);
     }else if (other.tag == "Bullet" && isATutorial == true)
     {
+      plr.AddScore(score);
+      Destroy(gameObject);
+      Destroy(other.gameObject);
       routFollow.speedModifier = 0.05f;
     }
   }
