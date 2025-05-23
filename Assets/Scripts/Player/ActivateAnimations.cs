@@ -10,6 +10,9 @@ public class ActivateAnimations : MonoBehaviour
 
     public GameObject HUD;
     public GameObject FinalScore;
+    
+    public GameObject tutscreen1;
+    public GameObject tutscreen2;
 
     private void OnTriggerEnter(Collider other)
     { 
@@ -73,13 +76,25 @@ public class ActivateAnimations : MonoBehaviour
         if (other.CompareTag("TutorialTrigger1"))
         {
             routFollow.speedModifier = 0.0f;
+            tutscreen1.SetActive(true);
             other.gameObject.SetActive(false);
         }
         
         if (other.CompareTag("TutorialTrigger2"))
         {
             routFollow.speedModifier = 0.0f;
+            tutscreen2.SetActive(true);
             other.gameObject.SetActive(false); 
+        }
+        
+        if (other.CompareTag("CloseTuto1"))
+        {
+            tutscreen1.SetActive(false);
+        }
+        
+        if (other.CompareTag("CloseTuto2"))
+        {
+            tutscreen2.SetActive(false);
         }
         
         if (other.CompareTag("EndGame"))
