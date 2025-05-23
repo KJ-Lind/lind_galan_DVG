@@ -5946,8 +5946,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   myAnimationController: {fileID: 214310144}
   routFollow: {fileID: 214310137}
-  HUD: {fileID: 0}
-  FinalScore: {fileID: 0}
+  HUD: {fileID: 735372825}
+  FinalScore: {fileID: 8448322147764945647}
 --- !u!54 &214310143
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -11401,8 +11401,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1855482855968116607, guid: 1256363cdd4dee446a857906d8158355, type: 3}
+    m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1256363cdd4dee446a857906d8158355, type: 3}
 --- !u!1001 &398695908
 PrefabInstance:
@@ -12190,7 +12189,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4537420558883232, guid: d17bd81f00e4eb843a71e73358112786, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -10.998917
+      value: -39.869324
       objectReference: {fileID: 0}
     - target: {fileID: 4537420558883232, guid: d17bd81f00e4eb843a71e73358112786, type: 3}
       propertyPath: m_LocalRotation.w
@@ -15795,7 +15794,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4361623287756760, guid: 6d2bb9154d502fd46a5faf6e3b55f9f1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -9.415451
+      value: -38.28586
       objectReference: {fileID: 0}
     - target: {fileID: 4361623287756760, guid: 6d2bb9154d502fd46a5faf6e3b55f9f1, type: 3}
       propertyPath: m_LocalRotation.w
@@ -33021,7 +33020,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4812795238270496, guid: cd6ef13c75034bc4d820dfaf562e4a46, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -17.372604
+      value: -46.24301
       objectReference: {fileID: 0}
     - target: {fileID: 4812795238270496, guid: cd6ef13c75034bc4d820dfaf562e4a46, type: 3}
       propertyPath: m_LocalRotation.w
@@ -39422,7 +39421,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4044910024888608, guid: 94f10da449387134eb5a2276906ccdfd, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -20.629105
+      value: -49.49951
       objectReference: {fileID: 0}
     - target: {fileID: 4044910024888608, guid: 94f10da449387134eb5a2276906ccdfd, type: 3}
       propertyPath: m_LocalRotation.w
@@ -44314,7 +44313,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4261960537057858, guid: 24b4d8ad04155c244b2b776c5532e76f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -13.7211
+      value: -42.591507
       objectReference: {fileID: 0}
     - target: {fileID: 4261960537057858, guid: 24b4d8ad04155c244b2b776c5532e76f, type: 3}
       propertyPath: m_LocalRotation.w
@@ -57052,7 +57051,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4171262313632050, guid: 263b26f2316871f46a4bda232a61ec44, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -13.259598
+      value: -42.13
       objectReference: {fileID: 0}
     - target: {fileID: 4171262313632050, guid: 263b26f2316871f46a4bda232a61ec44, type: 3}
       propertyPath: m_LocalRotation.w
@@ -60454,7 +60453,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8517613150400656484, guid: 0b53e0d8db986bd49aebac55e6bce5b2, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -11.440399
+      value: -40.310806
       objectReference: {fileID: 0}
     - target: {fileID: 8517613150400656484, guid: 0b53e0d8db986bd49aebac55e6bce5b2, type: 3}
       propertyPath: m_LocalRotation.w
@@ -60587,3 +60586,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1820d20bd0489634ca9d33eff0bef5b0, type: 3}
+--- !u!1 &8448322147764945647 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8448322146460199440, guid: 1820d20bd0489634ca9d33eff0bef5b0, type: 3}
+  m_PrefabInstance: {fileID: 8448322147764945646}
+  m_PrefabAsset: {fileID: 0}

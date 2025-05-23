@@ -24,6 +24,9 @@ TagManager:
   - LookBack
   - ReturnToPath
   - EndGame
+  - OpenGame
+  - Credits
+  - Exit
   layers:
   - Default
   - TransparentFX
