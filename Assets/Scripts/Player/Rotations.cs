@@ -21,6 +21,7 @@ public class Rotations : MonoBehaviour
         if (other.tag == "ReturnToPath")
         {
             newRot = originalDir;
+            rout.FollowPathRot = true;
         }
         else if (other.tag == "TriggerEnterZone1")
         {
@@ -64,6 +65,12 @@ public class Rotations : MonoBehaviour
             originalDir = transform.rotation;
             newRot = Quaternion.Euler(0f, -90f, 0f);
         }
+        else if (other.tag == "LookRight")
+        {
+            rout.FollowPathRot = false;
+            originalDir = transform.rotation;
+            newRot = Quaternion.Euler(0f, 90f, 0f);
+        }
 
     }
 
@@ -72,7 +79,6 @@ public class Rotations : MonoBehaviour
         Quaternion currRot = transform.rotation;
         if (!rout.FollowPathRot)
         {
-
             transform.rotation = Quaternion.Lerp(currRot,newRot,smoothspeed * Time.deltaTime);
         }
 
