@@ -6,6 +6,8 @@ public class ActivateAnimations : MonoBehaviour
 {
     [SerializeField] private Animator myAnimationController;
 
+    public RoutFollow routFollow;
+
     private void OnTriggerEnter(Collider other)
     { 
         if(other.CompareTag("TriggerEnterZone1"))
@@ -62,5 +64,18 @@ public class ActivateAnimations : MonoBehaviour
             myAnimationController.SetBool("LakeToMountain", true);
             myAnimationController.SetBool("AfterMountainTurn", false);
         }
+        
+        // TUTORIAL 
+        
+        if (other.CompareTag("TutorialTrigger1"))
+        {
+            routFollow.speedModifier = 0.0f;
+            other.gameObject.SetActive(false);
+        }
+        
+        /*if (other.CompareTag("TutorialTrigger2"))
+        {
+           
+        }*/
     }
 }
