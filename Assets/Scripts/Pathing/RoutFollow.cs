@@ -17,7 +17,7 @@ public class RoutFollow : MonoBehaviour
 
   private bool corotineAllowed;
 
-  public bool FollowPathRot;
+  public bool FollowPathRot = true;
 
     // Start is called before the first frame update
     void Start()
