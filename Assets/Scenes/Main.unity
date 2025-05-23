@@ -11313,6 +11313,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player_HUD
       objectReference: {fileID: 0}
+    - target: {fileID: 1855482855968116600, guid: 1256363cdd4dee446a857906d8158355, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1855482855968116604, guid: 1256363cdd4dee446a857906d8158355, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -37657,7 +37661,7 @@ GameObject:
   - component: {fileID: 1335823674}
   m_Layer: 0
   m_Name: EndGame
-  m_TagString: Untagged
+  m_TagString: EndGame
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -60492,6 +60496,10 @@ PrefabInstance:
     - target: {fileID: 8448322146460199440, guid: 1820d20bd0489634ca9d33eff0bef5b0, type: 3}
       propertyPath: m_Name
       value: FinalScore
+      objectReference: {fileID: 0}
+    - target: {fileID: 8448322146460199440, guid: 1820d20bd0489634ca9d33eff0bef5b0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8448322146460199917, guid: 1820d20bd0489634ca9d33eff0bef5b0, type: 3}
       propertyPath: m_Pivot.x
