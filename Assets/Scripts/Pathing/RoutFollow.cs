@@ -17,6 +17,8 @@ public class RoutFollow : MonoBehaviour
 
   private bool corotineAllowed;
 
+  public bool FollowPathRot;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -55,7 +57,7 @@ public class RoutFollow : MonoBehaviour
                           6 * (1 - tParam) * tParam * (p2 - p1) +
                           3 * Mathf.Pow(tParam, 2) * (p3 - p2);
 
-      if(direction != Vector3.zero)
+      if(direction != Vector3.zero && FollowPathRot)
       {
         transform.rotation = Quaternion.LookRotation(direction);
       }

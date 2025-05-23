@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 724350291103734553}
   - component: {fileID: 724350291103734552}
   - component: {fileID: 724350291103734555}
+  - component: {fileID: 750071043879503829}
   - component: {fileID: 724350291103734554}
   - component: {fileID: 125148141049913931}
   m_Layer: 0
@@ -102,6 +103,20 @@ CapsuleCollider:
   m_Height: 2
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &750071043879503829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 724350291103734557}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04cb5bd2dc76b6a4490f44fa4c64b0ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Turn: 0
+  smoothspeed: 10
 --- !u!114 &724350291103734554
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -245,6 +260,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ScreenPosition: {x: 0, y: 0, z: 0}
   CameraPos: {fileID: 724350292568690826}
+  WorldPos: {x: 0, y: 0, z: 0}
+  plr: {fileID: 0}
 --- !u!1 &724350292568690831
 GameObject:
   m_ObjectHideFlags: 0

@@ -7,14 +7,22 @@ public class GetMouse : MonoBehaviour
 {
     [SerializeField] Vector3 ScreenPosition;
     public Transform CameraPos;
+    public Vector3 WorldPos;
+    public Transform plr;
+
 
     void Update()
     {
-        // Obtener la posición del mouse desde el nuevo sistema de inputs
-        Vector2 mousePos = Mouse.current.position.ReadValue();
-        ScreenPosition = new Vector3(mousePos.x, mousePos.y, Camera.main.nearClipPlane + 8);
+        //CameraPos.rotation = plr.rotation;
 
-        Ray ray = Camera.main.ScreenPointToRay(ScreenPosition);
+        // Obtener la posición del mouse desde el nuevo sistema de inputs
+        ScreenPosition = Mouse.current.position.ReadValue();
+
+        ScreenPosition.z = Camera.main.nearClipPlane + 8;
+
+        WorldPos = Camera.main.ScreenToWorldPoint(ScreenPosition);
+
+        Ray ray = Camera.main.ScreenPointToRay(WorldPos);
 
         Debug.DrawRay(ray.origin, ray.direction * 100, Color.red);
 
@@ -24,6 +32,6 @@ public class GetMouse : MonoBehaviour
         }
 
         Vector3 new_pos = Camera.main.ScreenToWorldPoint(ScreenPosition);
-        transform.position = new_pos;
+        transform.position = WorldPos;
     }
 }
