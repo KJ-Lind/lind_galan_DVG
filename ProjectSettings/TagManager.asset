@@ -17,6 +17,8 @@ TagManager:
   - LakeToMountain
   - Pivot1
   - Pivot2
+  - TutorialTrigger1
+  - TutorialTrigger2
   layers:
   - Default
   - TransparentFX

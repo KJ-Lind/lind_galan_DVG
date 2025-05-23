@@ -73,9 +73,10 @@ public class ActivateAnimations : MonoBehaviour
             other.gameObject.SetActive(false);
         }
         
-        /*if (other.CompareTag("TutorialTrigger2"))
+        if (other.CompareTag("TutorialTrigger2"))
         {
-           
-        }*/
+            routFollow.speedModifier = 0.0f;
+            other.gameObject.SetActive(false); 
+        }
     }
 }
